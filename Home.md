@@ -1,4 +1,8 @@
-# Features
+# General description
+A simple, configurable, cross-platform C library, that allows you to drive any display equipped with an HD44780 driver.  
+The library contains ready-to-run examples for different platforms, as well as templates for driver interfaces that speed up usage in your projects.
+
+# Implemented features
 * Works with LCD connected in 4-bit mode,
 * One-direction or bi-direction communication with LCD (predefined time slots or LCD RW pin usage)
 * Easy to port on different microcontrollers
@@ -16,3 +20,8 @@
     * 4 lines 20 characters (2004)
 * Allows to configure and compile only functionality that will be needed in the project
 * Allows to control LCD backlight
+
+# ToDo features
+ * add more LCD types
+ * driver interface examples for SPI mode
+ * driver interface examples for I2C mode
