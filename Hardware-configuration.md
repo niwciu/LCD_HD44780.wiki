@@ -1,4 +1,4 @@
-# Direct connection of the display to the microcontroller.
+# Basic mode.
 ## Requirements
 - LCD should be connected to uC in 4bit mode 
 - LCD RW Pin can be connected to uC or GND -> user must define specific options in library configuration.
@@ -23,7 +23,13 @@ When using controller that is not 5V pin tolerant, appropriate voltage levels co
   - LCD_RW,
   - LCD_BCKL
 
-# Display connection for library SPI mode.
+# SPI mode.
+## Requirements
+TBD
+## Schematics
+TBD
+
+# I2C mode.
 ## Requirements
 TBD
 ## Schematics
