@@ -1,4 +1,52 @@
-# Library file structure
+# Project folders structure
+```bash 
+LCD_HD44780
+├───.github
+├───doc
+├───examples
+│   ├───ATMEGA328P_ARDUINO_UNO_R3
+│   ├───config
+│   ├───doc
+│   ├───ESP8266_NONOS_SDK
+│   ├───lcd_driver_intrface_example_implementations
+│   └───STM32G071RB_NUCLEO_BARE_METAL
+│   └───STM32G474RE_NUCLEO_CUBE_IDE_LL
+├───reports
+│   ├───Code_Coverage
+│   └───Cyclomatic_Complexity
+├───src
+└───test
+    ├───hw_test
+    │   ├───ATMEGA328P_ARDUINO_UNO_R3
+    │   └───STM32F030R8_CUBE_IDE
+    ├───lcd_hd44780
+    ├───template                
+    └───unity
+```
+# Project folders description:
+- .github -> folder with githubactions .yml scripts for tunning Github Actions
+- doc -> folder for any documentation needed or created in the project
+- examples -> folder with example hardware implementations contain ready to compile examples for different uC and templates of lcd_driver_interface implementations.
+  - ATMEGA328P_ARDUINO_UNO_R3 -> example project
+  - config ->  tollchain files
+  - doc -> files used for examples documentation
+  - ESP8266_NONOS_SDK -> example project
+  - lcd_driver_intrface_example_implementations -> as named
+  - STM32G071RB_NUCLEO_BARE_METAL -> example project
+  - STM32G474RE_NUCLEO_CUBE_IDE_LL -> example project
+- reports -> folder with generated reports from cmake ccmr target and cmake ccr target are stored.  
+  - CCR -> GCOVR output report
+  - CCMR -> Lizard Code Complexity Metrix output report. 
+- src -> library source files
+- test -> folder where all tests are written. The folder contains following subfolders:
+  - hw_test -> folder with configurations/setups for specific ucontrollers to make integration tests
+  - lcd_hd44780 -> folder where all unit tests for lcd_hd44780 module are kept
+  - template -> empty setup for uint test (copy, paste, rename, edit for new module unit testing) 
+  - unity -> unity framework
+
+
+
+# Library src files structure
 
 ```bash 
 LCD_HD44780
@@ -15,7 +63,7 @@ LCD_HD44780
 ```
 
 
-# Library files description
+# Library src files description
 
 ## lcd_hd44780_avr_specific.c
 C file with functions specific to AVR microcontrollers. 
