@@ -17,8 +17,12 @@ LCD_HD44780
 
 # Library files description
 
-## lcd_hd44780_avr_specific.c and lcd_hd44780_avr_specific.h
-C and header file with functions specific to AVR microcontrollers. 
+## lcd_hd44780_avr_specific.c
+C file with functions specific to AVR microcontrollers. 
+When compiling library for AVR microcontroller, those files need to bee added to the project. (look at the CMakeLists.txt files in examples)  
+
+## lcd_hd44780_avr_specific.h
+Header file with functions specific to AVR microcontrollers. 
 When compiling library for AVR microcontroller, those files need to bee added to the project. (look at the CMakeLists.txt files in examples)  
 
 
