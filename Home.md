@@ -1,5 +1,5 @@
 
-![IMG_20240806_184040](https://github.com/user-attachments/assets/ba34e869-e950-4c4d-a1b0-25dc101c5e27)
+![IMG_20240806_184040](https://github.com/user-attachments/assets/4847304c-ddfd-496f-a561-22ca4e5b8fab)
 
 # General description
 A simple, configurable, cross-platform C library, that allows you to drive any display equipped with an HD44780 driver.  
