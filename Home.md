@@ -1,14 +1,15 @@
+<div align="center">
 
 ![lcd_hd44780_header](https://github.com/user-attachments/assets/34ef4a66-2f08-4057-8b54-51be6f783df2)
-
+</div>
 
 
 # General description
 
 ![GitHub License](https://img.shields.io/github/license/niwciu/LCD_HD44780)
 ![GitHub top language](https://img.shields.io/github/languages/top/niwciu/LCD_HD44780)
-![GitHub Release](https://img.shields.io/github/v/release/niwciu/LCD_HD44780)  
-![GitHub branch check runs](https://img.shields.io/github/check-runs/niwciu/LCD_HD44780/main)  
+![GitHub Release](https://img.shields.io/github/v/release/niwciu/LCD_HD44780)
+![GitHub branch check runs](https://img.shields.io/github/check-runs/niwciu/LCD_HD44780/main) 
 ![CI Pipeline](https://github.com/niwciu/LCD_HD44780/actions/workflows/CI_Pipeline.yml/badge.svg)
 <br><br>
 <b><a href='https://niwciu.github.io/LCD_HD44780/reports/CCR/lcd_hd44780_report.html'>Library GCOVR Report</a></b>  
