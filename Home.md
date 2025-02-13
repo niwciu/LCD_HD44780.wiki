@@ -1,5 +1,6 @@
 
-![IMG_20240806_184040](https://github.com/user-attachments/assets/e4d0a212-e7fc-4d60-82d5-acb44ff15912)
+![lcd_hd44780_header](https://github.com/user-attachments/assets/34ef4a66-2f08-4057-8b54-51be6f783df2)
+
 
 
 # General description
