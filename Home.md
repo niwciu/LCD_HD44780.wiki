@@ -1,7 +1,5 @@
-<div align="center">
 
 ![lcd_hd44780_header](https://github.com/user-attachments/assets/34ef4a66-2f08-4057-8b54-51be6f783df2)
-</div>
 
 
 # General description
