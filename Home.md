@@ -10,12 +10,13 @@
 ![GitHub branch check runs](https://img.shields.io/github/check-runs/niwciu/LCD_HD44780/main) 
 ![CI Pipeline](https://github.com/niwciu/LCD_HD44780/actions/workflows/CI_Pipeline.yml/badge.svg)
 <br><br>
-<b><a href='https://niwciu.github.io/LCD_HD44780/reports/CCR/lcd_hd44780_report.html'>Library GCOVR Report</a></b>  
-<b><a href='https://niwciu.github.io/LCD_HD44780/reports/CCM/lcd_hd44780.html'>Library Code Complexity Report</a></b>  
-
-
 A simple, configurable, cross-platform C library, that allows you to drive any display equipped with an HD44780 driver. Library is completely separated from driver layer so can be used to drive LCD directly with GPIO or through SPI or I2C interface.
 The library contains ready-to-run examples for different platforms, as well as templates for driver interfaces that speed up integration process with your projects.
+# Useful Links
+[**Library GCOVR Report**](https://niwciu.github.io/LCD_HD44780/reports/CCR/lcd_hd44780_report.html)<br>
+[**Library Code Complexity Report**](https://niwciu.github.io/LCD_HD44780/reports/CCM/lcd_hd44780.html) <br><br>
+[**Code Documentation**](https://niwciu.github.io/LCD_HD44780/doc/LCD_HD44780_lib_doc/html/index.html)<br><br>
+[**HD44780 Custom Character Generator**](https://github.com/niwciu/HD44780_CHAR_GENERATOR) - a web tool that allows graphical design of custom characters, combine those characters in char banks and automatic generation of C code for this library.<br>
 
 ***
 
